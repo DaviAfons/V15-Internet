@@ -1,4 +1,3 @@
-
 window.V15Downloads = (() => {
 
     const arquivos = [
@@ -23,7 +22,12 @@ window.V15Downloads = (() => {
             tamanho: 850000
         },
         {
-            nome: "Música MIDI",
+            nome: "MIDI • Samba de verão", arquivo: "samba.mid", tamanho: 32000
+        },
+        { nome: "MIDI • Pop de garagem", arquivo: "pop.mid", tamanho: 38000 },
+        { nome: "Mapas para Quake", arquivo: "mapas.zip", tamanho: 540000 },
+        {
+            nome: "MIDI • Heavy metal",
             arquivo: "metal.mid",
             tamanho: 45000
         },
@@ -139,7 +143,7 @@ window.V15Downloads = (() => {
         <div id="v15Downloads">
 
             <div class="download97-titulo">
-                V15 Download Manager 1.0
+                V15 Download Manager 1.1
             </div>
 
             <div class="download97-painel">
