@@ -58,8 +58,8 @@
                     Notícias
                 </a>
 
-                <a href="#" data-site="www.rock97.net">
-                    Rock & Metal
+                <a href="#" data-site="www.som97.net">
+                    Som 97 • Música
                 </a>
 
                 <a href="#" data-site="www.infoworld.net">
@@ -70,16 +70,16 @@
                     Loja de informática
                 </a>
 
-                <a href="#" data-site="www.metalclub.net">
-                    Fã-clube de metal
+                <a href="#" data-site="www.fitamix.net">
+                    Clube Fita Mix
                 </a>
 
                 <a href="#" data-site="www.videoclube.net">
                     Locadora VHS
                 </a>
 
-                <a href="#" data-site="www.davihome.net">
-                    Davi's Homepage
+                <a href="#" data-site="www.linahome.net">
+                    Homepage da Lina
                 </a>
 
                 <a href="#" data-site="www.gamezone.net">
@@ -133,9 +133,9 @@
 
                 <article>
 
-                    <a href="#" data-site="www.rock97.net">
+                    <a href="#" data-site="www.som97.net">
                         <strong>
-                            O melhor do rock e heavy metal
+                            Do rap ao metal • discos para ouvir nas férias
                         </strong>
                     </a>
 
@@ -194,12 +194,12 @@
 
             <p>
                 Melhor visualizado em 800x600<br>
-                Compatível com V15 Navigator 1.0
+                Compatível com V15 Navigator 1.1
             </p>
 
             <small>
                 Copyright © 1997 V15 Internet.<br>
-                Todos os direitos reservados.
+                V15 Internet 1.1 Public Edition • Criação de Davi Afonso
             </small>
 
         </footer>
@@ -207,27 +207,28 @@
     </div>
 `,
 
-    "www.rock97.net": `
-            <h1>ROCK 97</h1>
+    "www.som97.net": `
+            <h1>SOM 97</h1>
 
-            <p>Seu portal de rock e heavy metal.</p>
+            <p>Pop, MPB, rock, rap, metal e música eletrônica.</p>
 
             <hr>
 
             <h2>Notícias musicais</h2>
 
             <p>
-                Novas bandas de garagem estão conquistando
-                espaço no cenário musical.
+                A rádio do bairro abriu espaço para bandas de garagem. Grave duas músicas em fita cassete e leve à feira de domingo!
             </p>
 
             <h3>Discos recomendados</h3>
 
             <ul>
                 <li>Powerslave - Iron Maiden</li>
-                <li>Paranoid - Black Sabbath</li>
-                <li>Master of Puppets - Metallica</li>
-                <li>Blizzard of Ozz - Ozzy Osbourne</li>
+                <li>Verde, Anil, Amarelo, Cor-de-Rosa e Carvão - Marisa Monte</li>
+                <li>Sobrevivendo no Inferno - Racionais MC’s</li>
+                <li>Homework - Daft Punk</li>
+                <li>Spice - Spice Girls</li>
+                <li>Acústico MTV - Titãs</li>
             </ul>
 
             <a href="#" data-site="www.v15.net">
@@ -271,6 +272,13 @@
                 Cada vez mais famílias estão adquirindo
                 computadores e descobrindo a rede mundial.
             </p>
+
+            <h2>Esportes • final no sábado</h2>
+            <p>Depois de um empate em 3 a 3, as equipes da Vila e do Centro decidem a copa de futsal às 16h no ginásio municipal.</p>
+
+            <h2>Cultura • cinema na praça</h2>
+            <p>Na sexta, um lençol vira tela na praça da estação. A sessão de De Volta para o Futuro começa às 19h. Leve uma cadeira!</p>
+            <a href="#" data-site="www.videoclube.net">Confira outras fitas na locadora</a>
 
             <h2>Tecnologia nas escolas</h2>
 
@@ -471,10 +479,10 @@
       palavras: "internet modem conexão provedor",
     },
     {
-      url: "www.rock97.net",
-      titulo: "Rock 97",
-      descricao: "Notícias de rock e heavy metal.",
-      palavras: "rock metal música bandas discos",
+      url: "www.som97.net",
+      titulo: "Som 97",
+      descricao: "Notícias musicais e discos recomendados.",
+      palavras: "rock metal música bandas discos mpb rap pop eletrônica titãs maiden marisa monte daft punk racionais",
     },
     {
       url: "www.infoworld.net",
@@ -486,7 +494,7 @@
       url: "www.gazeta.net",
       titulo: "Gazeta Digital",
       descricao: "Notícias e acontecimentos.",
-      palavras: "jornal notícias cotidiano",
+      palavras: "jornal notícias cotidiano esportes futsal cultura cinema escolas",
     },
     {
       url: "www.microshop.net",
@@ -495,22 +503,22 @@
       palavras: "informática computador pentium loja modem",
     },
     {
-      url: "www.metalclub.net",
-      titulo: "Metal Club",
-      descricao: "Comunidade de fãs de heavy metal.",
-      palavras: "rock metal música iron maiden bandas",
+      url: "www.fitamix.net",
+      titulo: "Clube Fita Mix",
+      descricao: "Seleção de músicas em fita cassete.",
+      palavras: "rock metal música samba manguebeat axé rap maracatu elis regina black sabbath",
     },
     {
       url: "www.videoclube.net",
       titulo: "VideoClube",
       descricao: "Locadora de filmes VHS.",
-      palavras: "filmes cinema vhs rambo locadora",
+      palavras: "filmes cinema vhs locadora rei leão animação comédia romance quatrilho jurassic park de volta para o futuro exterminador sintonia de amor esqueceram de mim",
     },
     {
-      url: "www.davihome.net",
-      titulo: "Davi's Homepage",
-      descricao: "Página pessoal de Davi.",
-      palavras: "davi pessoal programação rock",
+      url: "www.linahome.net",
+      titulo: "Homepage da Lina",
+      descricao: "Página pessoal da Lina.",
+      palavras: "lina pessoal fotografia baixo computadores",
     },
     {
       url: "www.gamezone.net",
@@ -524,6 +532,10 @@
       descricao: "Buscador da rede V15.",
       palavras: "busca pesquisa internet",
     },
+    { url: "www.chat.v15.net", titulo: "V15 Chat", descricao: "Sete salas de bate-papo.", palavras: "geral música informática games cinema esportes amizades conversa" },
+    { url: "www.mail.v15.net", titulo: "V15 Mail", descricao: "Correio eletrônico simulado.", palavras: "email e-mail mensagens" },
+    { url: "www.downloads.v15.net", titulo: "Downloads", descricao: "Jogos, música e utilitários.", palavras: "doom quake winamp midi metal samba pop mapas dos papel de parede" },
+    { url: "www.conta.v15.net", titulo: "Central do Assinante", descricao: "Consulte seu plano e histórico de conexão.", palavras: "conta custos telefone" },
   ];
 
   function normalizarBusca(texto) {
