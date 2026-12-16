@@ -1,0 +1,426 @@
+
+/* ==========================================
+   V15 INTERNET 1.0 - MOBILE EDITION
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* CONFIGURACOES GERAIS */
+
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        min-height: 100dvh;
+        margin: 0;
+        padding: 10px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    input,
+    select,
+    textarea {
+        max-width: 100%;
+        font-size: 16px;
+    }
+
+    button {
+        min-height: 40px;
+        font-size: 13px;
+        touch-action: manipulation;
+    }
+
+    input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+    }
+
+    [hidden] {
+        display: none !important;
+    }
+
+
+    /* DISCADOR */
+
+    .janela {
+        width: 100%;
+        max-width: 480px;
+        box-shadow: 2px 2px #004040;
+    }
+
+    .barra-titulo {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .conteudo {
+        padding: 12px;
+    }
+
+    .cabecalho h1 {
+        font-size: 28px;
+    }
+
+    .cabecalho p {
+        font-size: 12px;
+    }
+
+    .botoes {
+        display: flex;
+        gap: 8px;
+    }
+
+    .botoes button {
+        flex: 1;
+        padding: 10px 5px;
+    }
+
+    #terminal {
+        height: 140px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    #status {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+
+    /* NAVEGADOR */
+
+    .janela-navegador {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-shadow: 2px 2px #004040;
+    }
+
+    .barra-ferramentas {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+        padding: 5px;
+    }
+
+    .barra-ferramentas button {
+        width: 100%;
+        padding: 8px 4px;
+    }
+
+    .barra-endereco {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 5px;
+    }
+
+    .barra-endereco label {
+        grid-column: 1 / -1;
+    }
+
+    #navEndereco {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    #navPagina {
+        width: 100%;
+        height: 65vh;
+        height: 65dvh;
+        min-height: 300px;
+        padding: 8px;
+
+        overflow: auto;
+        overflow-wrap: anywhere;
+
+        font-size: 14px;
+    }
+
+    #navPagina img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #navPagina h1 {
+        font-size: 26px;
+    }
+
+    #navPagina h2 {
+        font-size: 20px;
+    }
+
+    .nav-rodape {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    #navStatus {
+        font-size: 11px;
+        flex: 1;
+    }
+
+    #navProgresso {
+        width: 90px;
+    }
+
+
+    /* PORTAL V15 INTERNET */
+
+    .portal97-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .portal97-cabecalho {
+        padding: 10px 5px;
+    }
+
+    #navPagina .portal97-cabecalho h1 {
+        font-size: 23px;
+    }
+
+    .portal97-cabecalho p {
+        font-size: 12px;
+    }
+
+    .portal97-menu a {
+        padding: 10px;
+        font-size: 14px;
+        border-bottom: 1px dotted #aaaaaa;
+    }
+
+    .portal97-publicidade {
+        padding: 8px;
+    }
+
+    .portal97-publicidade h2 {
+        font-size: 21px;
+    }
+
+    .portal97-principal {
+        min-width: 0;
+    }
+
+    #contadorVisitantes {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+
+
+    /* SITES DA INTERNET FICTICIA */
+
+    .site-microshop,
+    .site-metal,
+    .site-video,
+    .site-pessoal,
+    .site-games,
+    .site-busca {
+        padding: 10px;
+        min-width: 0;
+    }
+
+    #navPagina .site-microshop h1,
+    #navPagina .site-metal h1,
+    #navPagina .site-video h1,
+    #navPagina .site-pessoal h1,
+    #navPagina .site-games h1 {
+        font-size: 24px;
+    }
+
+    #navPagina table {
+        font-size: 12px;
+        max-width: 100%;
+    }
+
+    #navPagina table td,
+    #navPagina table th {
+        overflow-wrap: anywhere;
+    }
+
+
+    /* WEBBUSCA */
+
+    #navPagina .site-busca h1 {
+        font-size: 36px;
+    }
+
+    #webBuscaForm {
+        flex-direction: column;
+    }
+
+    #webBuscaForm button {
+        width: 100%;
+    }
+
+
+    /* V15 MAIL */
+
+    #v15Mail .mail-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #v15Mail .mail-pastas {
+        min-height: auto;
+
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+    }
+
+    #v15Mail .mail-pastas strong,
+    #v15Mail .mail-pastas hr {
+        grid-column: 1 / -1;
+    }
+
+    #v15Mail .mail-pastas button {
+        margin: 0;
+        text-align: center;
+    }
+
+    #v15Mail .mail-ferramentas button {
+        flex: 1;
+    }
+
+    #mailConteudo {
+        min-width: 0;
+    }
+
+    #mailConteudo textarea {
+        font-size: 16px;
+    }
+
+
+    /* V15 CHAT */
+
+    #v15Chat .chat97-login {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #v15Chat .chat97-area {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #v15Chat #chatMensagens {
+        height: 220px;
+        font-size: 12px;
+    }
+
+    #v15Chat #chatUsuarios {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+    }
+
+    #v15Chat #chatUsuarios strong {
+        width: 100%;
+    }
+
+    #v15Chat #chatUsuarios p {
+        margin: 0;
+        padding: 3px;
+        background: #eeeeee;
+    }
+
+    #v15Chat .chat97-envio {
+        flex-wrap: wrap;
+    }
+
+    #chatTexto {
+        min-width: 0;
+    }
+
+    #chatSair {
+        width: 100%;
+        margin-top: 5px;
+    }
+
+
+    /* V15 DOWNLOAD MANAGER */
+
+    #v15Downloads .download97-painel {
+        padding: 8px;
+    }
+
+    #downloadIniciar {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    #v15Downloads .download97-botoes button {
+        flex: 1;
+    }
+
+    #v15Downloads #downloadBarra {
+        height: 24px;
+    }
+
+    #downloadLimpar {
+        width: 100%;
+    }
+
+
+    /* CENTRAL DO ASSINANTE */
+
+    #v15Conta .conta97-painel {
+        padding: 8px;
+    }
+
+    #v15Conta .conta97-total {
+        font-size: 18px;
+        padding: 10px 5px;
+    }
+
+    #v15Conta .conta97-tabela {
+        min-width: 300px;
+        font-size: 11px;
+    }
+
+    #v15Conta .conta97-tabela th,
+    #v15Conta .conta97-tabela td {
+        padding: 4px;
+    }
+
+}
+
+
+/* CELULARES COM TELAS MENORES */
+
+@media screen and (max-width: 360px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .conteudo {
+        padding: 8px;
+    }
+
+    .cabecalho h1 {
+        font-size: 24px;
+    }
+
+    #navPagina {
+        padding: 5px;
+    }
+
+    #navPagina .portal97-cabecalho h1 {
+        font-size: 20px;
+    }
+
+    #v15Mail .mail-pastas {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #v15Chat .chat97-envio button {
+        width: 100%;
+    }
+
+}

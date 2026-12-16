@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>V15 Internet - 1997</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/mobile.css" />
+  </head>
+  <body>
+    <div class="janela">
+      <div class="barra-titulo">V15 Internet - Acesso Discado</div>
+
+      <div class="conteudo">
+        <div class="cabecalho">
+          <h1>V15 INTERNET</h1>
+          <p>Seu computador conectado ao mundo.</p>
+          <small>Versão 1.0 - 1997</small>
+        </div>
+
+        <hr />
+
+        <label for="usuario">Nome de usuário:</label>
+        <input type="text" id="usuario" />
+
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" />
+
+        <label for="telefone">Número telefônico:</label>
+        <input type="text" id="telefone" value="555-1997" />
+
+        <label for="modem">Velocidade do modem:</label>
+        <select id="modem">
+          <option value="14400">14.400 bps</option>
+          <option value="28800">28.800 bps</option>
+          <option value="33600" selected>33.600 bps</option>
+          <option value="56000">56.000 bps</option>
+        </select>
+
+        <div class="configuracoes">
+          <label>
+            <input type="checkbox" id="somModem" checked />
+            Ativar som do modem
+          </label>
+        </div>
+
+        <div id="terminal">Modem pronto.</div>
+
+        <div class="botoes">
+          <button id="conectar">Conectar</button>
+          <button id="desconectar" disabled>Desconectar</button>
+        </div>
+      </div>
+
+      <div id="status">Desconectado</div>
+    </div>
+
+    <section id="navegador" class="janela-navegador" hidden>
+      <div class="barra-titulo">V15 Navigator 1.0</div>
+
+      <div class="barra-ferramentas">
+        <button id="navVoltar">◀ Voltar</button>
+        <button id="navAvancar">Avançar ▶</button>
+        <button id="navAtualizar">Atualizar</button>
+        <button id="navInicio">Início</button>
+      </div>
+
+      <form id="navFormulario" class="barra-endereco">
+        <label for="navEndereco">Endereço:</label>
+
+        <input type="text" id="navEndereco" value="http://www.v15.net" />
+
+        <button id="navIr" type="submit">Ir</button>
+      </form>
+
+      <div id="navPagina"></div>
+
+      <div class="nav-rodape">
+        <span id="navStatus">Pronto</span>
+
+        <progress id="navProgresso" value="0" max="100"></progress>
+      </div>
+    </section>
+
+    <script src="js/modem.js"></script>
+    <script src="js/sites.js"></script>
+    <script src="js/mail.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/downloads.js"></script>
+    <script src="js/conta.js"></script>
+    <script src="js/navegador.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
