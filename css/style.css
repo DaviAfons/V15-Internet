@@ -598,3 +598,15 @@ body {
     margin: 5px 0;
 }
 
+
+.boas-vindas {
+    background: #ffffdc;
+    color: #151515;
+    border: 2px inset #eee;
+    padding: 10px 12px;
+    line-height: 1.4;
+}
+.boas-vindas strong { color: navy; }
+.boas-vindas p { margin: 5px 0; }
+.boas-vindas small { font-size: 12px; }
+#navPagina { overflow-wrap: anywhere; }
