@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>V15 Internet - 1997</title>
+    <title>V15 Internet 1.1 Public Edition | 1997</title>
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/mobile.css" />
   </head>
@@ -15,16 +15,20 @@
         <div class="cabecalho">
           <h1>V15 INTERNET</h1>
           <p>Seu computador conectado ao mundo.</p>
-          <small>Versão 1.0 - 1997</small>
+          <small>Versão 1.1 Public Edition • 1997</small>
         </div>
 
-        <hr />
+        <aside class="boas-vindas" id="aviso">
+          <strong>★ Bem-vindo à internet de 1997!</strong>
+          <p>Esta é uma simulação. Use apenas usuário e senha fictícios. Nunca digite sua senha real.</p>
+          <small>Experimente <b>viajante</b> e <b>disquete97</b>. Clique em Conectar e aguarde a discagem.</small>
+        </aside>
 
         <label for="usuario">Nome de usuário:</label>
-        <input type="text" id="usuario" />
+        <input type="text" id="usuario" autocomplete="off" aria-describedby="aviso" />
 
         <label for="senha">Senha:</label>
-        <input type="password" id="senha" />
+        <input type="password" id="senha" autocomplete="new-password" aria-describedby="aviso" />
 
         <label for="telefone">Número telefônico:</label>
         <input type="text" id="telefone" value="555-1997" />
@@ -56,7 +60,7 @@
     </div>
 
     <section id="navegador" class="janela-navegador" hidden>
-      <div class="barra-titulo">V15 Navigator 1.0</div>
+      <div class="barra-titulo">V15 Navigator 1.1</div>
 
       <div class="barra-ferramentas">
         <button id="navVoltar">◀ Voltar</button>
