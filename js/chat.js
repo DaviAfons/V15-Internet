@@ -20,19 +20,19 @@ const V15Chat = (() => {
             ]
         },
 
-        "Rock": {
-            usuarios: ["MetalHead", "Ozzy97", "GuitarMan", "RockGirl"],
+        "Música": {
+            usuarios: ["BiaFM", "DJLeo", "NinaMPB", "Baixo84"],
             frases: [
                 "Alguém aí curte Iron Maiden?",
-                "Black Sabbath é muito bom!",
+                "Gravei o especial de samba da rádio.",
                 "Comprei um disco novo hoje.",
-                "Powerslave é uma obra-prima!",
+                "Já ouviram o disco novo dos Racionais?",
                 "Alguém toca guitarra aqui?",
-                "Up the Irons!"
+                "Quem tem a fita das Spice Girls?"
             ]
         },
 
-        "Informatica": {
+        "Informática": {
             usuarios: ["ByteMan", "LinuxUser", "Pentium", "DOSMaster"],
             frases: [
                 "Alguém programa em C?",
@@ -55,11 +55,21 @@ const V15Chat = (() => {
             ]
         },
 
+        "Esportes": {
+            usuarios: ["Duda10", "BetoGol", "LiaVolei", "GuiBike"],
+            frases: ["Quem vai à final do futsal no sábado?", "Hoje acertei meu primeiro saque por cima!", "Domingo tem pedal na praça.", "Alguém acompanhou a corrida pelo rádio?"]
+        },
+
+        "Amizades": {
+            usuarios: ["Lua97", "BiaFlor", "RafaSol", "CaioWeb"],
+            frases: ["Primeira vez na sala?", "Quem também coleciona cartões telefônicos?", "Qual seria o nome da sua banda?", "Acabei de montar minha primeira homepage!"]
+        },
+
         "Cinema": {
             usuarios: ["VHSMan", "Cinema97", "FilmFan", "Rocky"],
             frases: [
                 "Aluguei uma fita VHS hoje.",
-                "Rambo é um clássico!",
+                "O Rei Leão sempre me faz chorar!",
                 "Alguém assistiu Jurassic Park?",
                 "De Volta para o Futuro é sensacional.",
                 "Não esqueçam de rebobinar as fitas!"
@@ -163,7 +173,7 @@ const V15Chat = (() => {
         <div id="v15Chat">
 
             <div class="chat97-titulo">
-                V15 Chat 1.0 - Internet Relay Chat
+                V15 Chat 1.1 - Internet Relay Chat
             </div>
 
             <form id="chatLogin" class="chat97-login">
@@ -172,7 +182,7 @@ const V15Chat = (() => {
                     <label for="chatApelido">Apelido:</label>
                     <input
                         id="chatApelido"
-                        value="Davi"
+                        value="Viajante"
                         maxlength="18"
                         required
                     >
@@ -182,11 +192,9 @@ const V15Chat = (() => {
                     <label for="chatSala">Sala:</label>
 
                     <select id="chatSala">
-                        <option value="Geral">#Geral</option>
-                        <option value="Rock">#Rock</option>
-                        <option value="Informatica">#Informatica</option>
-                        <option value="Games">#Games</option>
-                        <option value="Cinema">#Cinema</option>
+                        ${Object.keys(salas).map(nome =>
+                            `<option value="${nome}">#${nome}</option>`
+                        ).join("")}
                     </select>
                 </div>
 
@@ -457,8 +465,12 @@ const V15Chat = (() => {
             ]);
         }
 
+        if (/futsal|futebol|gol/.test(texto)) return "A final de sábado promete!";
+        if (/samba|rap|mpb|pop/.test(texto)) return "Tem espaço no lado B da minha fita. Que faixa você indica?";
+        if (/amizade|amigos/.test(texto)) return "Puxe uma cadeira! Qual é seu passatempo favorito?";
+
         if (texto.includes("maiden")) {
-            return "Iron Maiden é muito bom! Up the Irons!";
+            return "Iron Maiden é muito bom! Quem tem a fita das Spice Girls?";
         }
 
         if (texto.includes("linux")) {
@@ -473,7 +485,7 @@ const V15Chat = (() => {
             return "DOOM é um dos meus jogos favoritos!";
         }
 
-        if (texto.includes("rambo")) {
+        if (texto.includes("rei leão")) {
             return "Assisti esse filme em VHS!";
         }
 
