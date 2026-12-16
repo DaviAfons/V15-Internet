@@ -49,32 +49,32 @@ window.V15Sites = {
         </div>
     `,
 
-    "www.metalclub.net": `
+    "www.fitamix.net": `
         <div class="site-metal">
 
-            <h1>★ METAL CLUB ★</h1>
+            <h1>★ CLUBE FITA MIX ★</h1>
 
-            <p>HEAVY METAL FOREVER</p>
+            <p>Lado A, lado B e uma caneta para rebobinar.</p>
 
             <hr>
 
-            <h2>Bandas da semana</h2>
+            <h2>Fita da semana • seis faixas</h2>
 
             <ul>
-                <li>Iron Maiden</li>
-                <li>Black Sabbath</li>
-                <li>Judas Priest</li>
-                <li>Metallica</li>
-                <li>Megadeth</li>
-                <li>Motörhead</li>
+                <li>Chico Science &amp; Nação Zumbi — Maracatu Atômico</li>
+                <li>Elis Regina — Águas de Março</li>
+                <li>Black Sabbath — Paranoid</li>
+                <li>Racionais MC’s — Diário de um Detento</li>
+                <li>Daniela Mercury — O Canto da Cidade</li>
+                <li>Daft Punk — Around the World</li>
             </ul>
 
             <h2>Álbum recomendado</h2>
 
-            <h3>Powerslave - 1984</h3>
+            <h3>Afrociberdelia — 1996</h3>
 
             <p>
-                Um clássico do heavy metal britânico.
+                Guitarras e tambores de maracatu na mesma batida.
                 Recomendado para todos os nossos membros.
             </p>
 
@@ -82,8 +82,8 @@ window.V15Sites = {
 
             <p>Comunidade independente desde 1996.</p>
 
-            <a href="#" data-site="www.rock97.net">
-                Portal de notícias do rock
+            <a href="#" data-site="www.som97.net">
+                Mais discos no Som 97
             </a>
 
             <br><br>
@@ -114,7 +114,7 @@ window.V15Sites = {
                 </tr>
 
                 <tr>
-                    <td>Rambo: Programado para Matar</td>
+                    <td>O Rei Leão (animação)</td>
                     <td>Disponível</td>
                 </tr>
 
@@ -134,10 +134,12 @@ window.V15Sites = {
                 </tr>
 
                 <tr>
-                    <td>Rocky IV</td>
+                    <td>Sintonia de Amor (romance)</td>
                     <td>Alugado</td>
                 </tr>
 
+                <tr><td>O Quatrilho (drama brasileiro)</td><td>Disponível</td></tr>
+                <tr><td>Esqueceram de Mim (comédia)</td><td>Disponível</td></tr>
             </table>
 
             <h3>Promoção de fim de semana</h3>
@@ -155,10 +157,10 @@ window.V15Sites = {
         </div>
     `,
 
-    "www.davihome.net": `
+    "www.linahome.net": `
         <div class="site-pessoal">
 
-            <h1>★ DAVI'S HOMEPAGE ★</h1>
+            <h1>★ HOMEPAGE DA LINA ★</h1>
 
             <p>Bem-vindo ao meu cantinho na internet!</p>
 
@@ -167,8 +169,8 @@ window.V15Sites = {
             <h2>Sobre mim</h2>
 
             <p>
-                Olá! Sou Davi, apaixonado por computadores,
-                programação e heavy metal.
+                Olá! Sou a Lina! Divido meu tempo entre computadores,
+                fotografia e o baixo da banda da escola.
             </p>
 
             <h2>Meu computador dos sonhos</h2>
@@ -183,8 +185,8 @@ window.V15Sites = {
             <h2>Meus sites favoritos</h2>
 
             <p>
-                <a href="#" data-site="www.metalclub.net">
-                    Metal Club
+                <a href="#" data-site="www.fitamix.net">
+                    Clube Fita Mix
                 </a>
             </p>
 
@@ -241,9 +243,7 @@ window.V15Sites = {
 
             <h2>Downloads</h2>
 
-            <p>DOOM Shareware - Em breve</p>
-            <p>Quake Demo - Em breve</p>
-            <p>Pacote de mapas - Em breve</p>
+            <a href="#" data-site="www.downloads.v15.net">DOOM Shareware e Quake Demo</a>
 
             <hr>
 
@@ -281,7 +281,7 @@ window.V15Sites = {
 
             <p>Experimente pesquisar:</p>
 
-            <p>Rock | Jogos | Informática | Filmes</p>
+            <p>Música | Jogos | Informática | Filmes | Esportes</p>
 
             <a href="#" data-site="www.v15.net">
                 Retornar ao portal
