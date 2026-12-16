@@ -3,17 +3,21 @@ const V15Mail = (() => {
 
     const contatos = [
         "suporte@v15.net",
-        "contato@metalclub.net",
+        "lina@linahome.net",
+        "balcao@videoclube.net",
+        "contato@fitamix.net",
         "vendas@microshop.net",
         "redacao@gazeta.net",
         "contato@gamezone.net"
     ];
 
     const mensagensAleatorias = [
+        { de: "lina@linahome.net", assunto: "Final do futsal", texto: "Vou fotografar a final no sábado. Depois conto como foi na sala Esportes!" },
+        { de: "balcao@videoclube.net", assunto: "Sessão de férias", texto: "Esqueceram de Mim voltou à prateleira. Passe na locadora e leve também O Rei Leão!" },
         {
-            de: "contato@metalclub.net",
-            assunto: "Encontro de fãs de heavy metal",
-            texto: "Estamos organizando um encontro de fãs de rock. Prepare suas camisetas de banda!"
+            de: "contato@fitamix.net",
+            assunto: "Qual música abre o lado B?",
+            texto: "Já gravamos rap, axé e metal no lado A. Responda com sua sugestão para fechar a fita!"
         },
         {
             de: "vendas@microshop.net",
@@ -39,6 +43,7 @@ const V15Mail = (() => {
 
     let caixa = {
         entrada: [
+            { de: "lina@linahome.net", assunto: "Minha primeira página!", texto: "Oi! Digite www.linahome.net no Navigator e veja meu cantinho. Mais tarde estarei na sala Amizades. Até lá!" },
             {
                 de: "suporte@v15.net",
                 assunto: "Bem-vindo à V15 Mail!",
@@ -163,7 +168,7 @@ const V15Mail = (() => {
         <div id="v15Mail">
 
             <div class="mail-titulo">
-                V15 Mail 1.0 - Correio Eletrônico
+                V15 Mail 1.1 - Correio Eletrônico
             </div>
 
             <div class="mail-ferramentas">
